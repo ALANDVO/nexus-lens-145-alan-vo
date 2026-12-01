@@ -1,8 +1,20 @@
 # Changelog
 
-## 1.6.0 — work-in-progress checkpoint
+## 1.7.0 — work-in-progress checkpoint
 
 Partial code published for continued development. Known issues: STATUS.md.
+
+## 1.6.0 — work-in-progress checkpoint
+
+Partial code published for continued development. Known issues: none.
+
+### Fixed
+- FastAPI app version synchronized with project version (1.3.0 → 1.6.0 in backend/main.py)
+
+### Verified
+- All 6 API tests pass
+- Plugin detail endpoint returns volar-lsp data correctly with lspServers
+- Frontend compiles without errors
 
 ## 1.5.0 — work-in-progress checkpoint
 
